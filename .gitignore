@@ -1,8 +1,35 @@
+# Python
 __pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
 .venv/
+
+# Local wheel
 dcm_seg_nodules-1.0.0-py3-none-any.whl
+
+# Environment
 .env
+
+# Generated data / pipeline outputs
 downloads/
 results/
- 
-nodules_export.json
+export_seg/
+rapports_extraits.csv
+
+# Reports (generated)
+reports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+

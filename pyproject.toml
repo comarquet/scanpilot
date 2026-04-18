@@ -1,47 +1,42 @@
 [project]
 name = "unboxed-ai"
 version = "0.1.0"
-description = "Our take on the unboxed ai hackathon"
+description = "Agentic radiology pipeline: DICOM SEG nodule analysis, LLM-driven report generation (Lung-RADS / RECIST), and interactive validation UI"
 authors = [
     { name = "Mathis", email = "maujogue15@gmail.com" }
 ]
 requires-python = ">=3.13"
 dependencies = [
     "dcm-seg-nodules",
+    "dicom2nifti",
     "dicomweb-client>=0.60.1",
+    "gradio>=6.8.0",
     "langchain>=1.2.10",
     "langchain-mistralai>=1.1.1",
+    "langchain-postgres>=0.0.17",
+    "langfuse>=3.14.5",
     "langgraph>=1.0.10",
+    "matplotlib",
+    "mistralai>=1.12.4",
+    "monai",
+    "nibabel",
     "numpy>=2.4.2",
+    "odfpy>=1.4.1",
+    "opencv-python",
+    "openpyxl>=3.1.5",
+    "pandas",
+    "plotly",
+    "pydantic>=2.12.5",
     "pydicom>=3.0.1",
+    "pynetdicom",
     "python-dotenv>=1.0.0",
     "requests>=2.32.0",
-    "simpleitk>=2.5.3",
-    "SimpleITK",
-    "nibabel",
-    "monai",
-    "opencv-python",
     "scikit-image",
-    "dicom2nifti",
-    "pynetdicom",
-    "pandas",
-    "matplotlib",
-    "plotly",
-    "dotenv>=0.9.9",
-    "langfuse>=3.14.5",
-    "langchain-postgres>=0.0.17",
-    "pydantic>=2.12.5",
+    "simpleitk>=2.5.3",
     "sqlalchemy>=2.0",
-    "openpyxl>=3.1.5",
-    "gradio>=6.8.0",
-    "mistralai>=1.12.4",
-    "odfpy>=1.4.1",
-    "fastapi>=0.115.0",
-    "uvicorn[standard]>=0.32.0",
 ]
 
 [project.scripts]
-unboxed-ai = "unboxed_ai:test"
 orthanc-pipeline = "unboxed_ai.orthanc_pipeline:main"
 
 [build-system]
@@ -51,6 +46,9 @@ build-backend = "uv_build"
 [tool.uv.sources]
 dcm-seg-nodules = { path = "dcm_seg_nodules-1.0.0-py3-none-any.whl" }
 
+[tool.uv.build-backend]
+module-root = ""
+
 [dependency-groups]
 dev = [
     "pytest>=9.0.2",
@@ -58,11 +56,8 @@ dev = [
     "ty>=0.0.19",
 ]
 
-[tool.ruff]
-exclude = ["WELCOME.ipynb"]
-
 [tool.ty.src]
-exclude = ["WELCOME.ipynb", "examples/langchain_mistralai_integration_example.py", "tests/test_mistral_call.py", "src/unboxed_ai/orthanc_pipeline.py", "src/unboxed_ai/experiences_api.py", "export_nodules_json.py", "process_ods.py", "src/unboxed_ai/lib/Services.py", "src/unboxed_ai/report_generation.py"]
+exclude = ["tests/test_mistral_call.py", "unboxed_ai/orthanc_pipeline.py", "scripts/export_nodules_json.py", "scripts/process_ods.py", "unboxed_ai/lib/Services.py", "unboxed_ai/report_generation.py"]
 
 [tool.pytest.ini_options]
 addopts = ["-m", "not integration"]

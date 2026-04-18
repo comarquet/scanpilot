@@ -1,0 +1,294 @@
+{
+  "judge:0301B7D6": {
+    "structure": "recist",
+    "reasoning": "The patient is enrolled in a clinical trial for lung neoplasia, and the reports focus on tracking measurable lesions and treatment response, which aligns with RECIST criteria."
+  },
+  "evolution:0301B7D6:recist": {
+    "lesions": [
+      {
+        "id": "F1",
+        "localisation": "upper lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "14/07/2020",
+            "diameter_mm": 34.3,
+            "delta_mm": null,
+            "interpretation": "Target lesion, baseline measurement"
+          },
+          {
+            "date": "01/09/2020",
+            "diameter_mm": 42.8,
+            "delta_mm": 8.5,
+            "interpretation": "Progressive disease, +25% increase"
+          },
+          {
+            "date": "24/10/2020",
+            "diameter_mm": 44.9,
+            "delta_mm": 2.1,
+            "interpretation": "Stable disease, minimal growth"
+          },
+          {
+            "date": "25/11/2020",
+            "diameter_mm": 55.1,
+            "delta_mm": 10.2,
+            "interpretation": "Progressive disease, +20% increase"
+          }
+        ]
+      }
+    ],
+    "autres_observations": "Right supraclavicular lymphadenopathy, initially stable, then progressive enlargement (24/10/2020), followed by stability (25/11/2020). No effusion reported."
+  },
+  "report:0301B7D6:recist": "**REPORT.**\n\nRegarding the previous CT scan, the following pulmonary parenchymal findings were observed:\n\n- **(F1)** Right paravertebral apical pulmonary nodule with neoplastic appearance, now measuring **59 mm** (previously 55 mm), showing progression in size (image [to be specified]).\n- **(F2)** New **37 mm** pulmonary nodule in the right lower lobe, neoplastic appearance (image [to be specified]).\n- **(F3)** New **11 mm** subpleural nodule in the right lower lobe, adjacent to F2 (image [to be specified]).\n- **(F4)** New **17 mm** nodule in the left lower lobe, neoplastic appearance (image [to be specified]).\n\nNo new suspicious parenchymal condensations or pleural effusion were identified.\n\n**CONCLUSIONS.**\nFindings compatible with **progressive disease (PD)** according to RECIST 1.1 criteria due to the appearance of new measurable lesions (F2, F3, F4) and progression of the target lesion (F1).",
+  "judge:063F6BB9": {
+    "structure": "recist",
+    "reasoning": "The patient is enrolled in a clinical trial for lung neoplasia, necessitating treatment response evaluation using RECIST criteria."
+  },
+  "evolution:063F6BB9:recist": {
+    "lesions": [
+      {
+        "id": "F1",
+        "localisation": "middle lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "14/06/2023",
+            "diameter_mm": 27.4,
+            "delta_mm": null,
+            "interpretation": "Target lesion, longest diameter recorded"
+          },
+          {
+            "date": "25/07/2023",
+            "diameter_mm": 22.8,
+            "delta_mm": -4.6,
+            "interpretation": "Partial response, diameter decreased"
+          }
+        ]
+      },
+      {
+        "id": "F2",
+        "localisation": "lower lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "14/06/2023",
+            "diameter_mm": 14.7,
+            "delta_mm": null,
+            "interpretation": "Non-target lesion, diameter recorded"
+          },
+          {
+            "date": "25/07/2023",
+            "diameter_mm": 14.8,
+            "delta_mm": 0.1,
+            "interpretation": "Stable disease, no significant change"
+          }
+        ]
+      },
+      {
+        "id": "F3",
+        "localisation": "middle lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "14/06/2023",
+            "diameter_mm": 10.7,
+            "delta_mm": null,
+            "interpretation": "Non-target lesion, diameter recorded"
+          },
+          {
+            "date": "25/07/2023",
+            "diameter_mm": 13.3,
+            "delta_mm": 2.6,
+            "interpretation": "Progressive disease, diameter increased"
+          }
+        ]
+      },
+      {
+        "id": "F4",
+        "localisation": "middle lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "14/06/2023",
+            "diameter_mm": 9.2,
+            "delta_mm": null,
+            "interpretation": "Non-target lesion, diameter recorded"
+          },
+          {
+            "date": "25/07/2023",
+            "diameter_mm": 13.6,
+            "delta_mm": 4.4,
+            "interpretation": "Progressive disease, diameter increased"
+          }
+        ]
+      }
+    ],
+    "autres_observations": ""
+  },
+  "report:063F6BB9:recist": "**CT Chest – Pulmonary Parenchyma Findings**\n\n**Clinical Indication:** Patient with lung neoplasia included in clinical trial.\n\n**Comparison:** Prior CT dated 25/07/2023.\n\n**Findings:**\n- **F1:** Previously identified nodule (SEG Segment 1) now measures **21.3 mm** (previously 22.8 mm) on slices [26, 27, 28]. Stable in size.\n- **F2:** No corresponding segmentation identified on current exam. *Presumed resolved or below detection threshold.*\n- **F3:** Previously identified nodule (SEG Segment 3) now measures **13.2 mm** (previously 13.3 mm) on slices [25, 26]. Stable in size.\n- **F4:** No corresponding segmentation identified on current exam. *Presumed resolved or below detection threshold.*\n- No new pulmonary nodules or parenchymal abnormalities.\n- No pleural effusion.\n\n**Conclusion:**\nStable pulmonary nodules (F1, F3) with no evidence of progression. No new lesions or pleural effusion.",
+  "judge:136F50A1": {
+    "structure": "recist",
+    "reasoning": "The patient has a history of metastatic disease with quantitatively monitored lung nodules and lymphadenopathy, requiring treatment response evaluation."
+  },
+  "evolution:136F50A1:recist": {
+    "lesions": [
+      {
+        "id": "F1",
+        "localisation": "upper lobe left",
+        "relation_spatiale": "F2 at 93 mm (inferior/medial)",
+        "measurements": [
+          {
+            "date": "28/01/2023",
+            "diameter_mm": 13.9,
+            "delta_mm": null,
+            "interpretation": "Target lesion, baseline measurement"
+          },
+          {
+            "date": "22/05/2023",
+            "diameter_mm": 14.2,
+            "delta_mm": 0.3,
+            "interpretation": "Stable disease"
+          },
+          {
+            "date": "18/07/2023",
+            "diameter_mm": 18.9,
+            "delta_mm": 4.7,
+            "interpretation": "Progressive disease, significant growth"
+          },
+          {
+            "date": "08/08/2023",
+            "diameter_mm": 19.3,
+            "delta_mm": 0.4,
+            "interpretation": "Stable disease, minimal change"
+          }
+        ]
+      },
+      {
+        "id": "F2",
+        "localisation": "lower lobe left",
+        "relation_spatiale": "F1 at 93 mm (superior/lateral)",
+        "measurements": [
+          {
+            "date": "28/01/2023",
+            "diameter_mm": 21.7,
+            "delta_mm": null,
+            "interpretation": "Target lesion, baseline measurement"
+          },
+          {
+            "date": "22/05/2023",
+            "diameter_mm": 23.3,
+            "delta_mm": 1.6,
+            "interpretation": "Stable disease"
+          },
+          {
+            "date": "18/07/2023",
+            "diameter_mm": 28.4,
+            "delta_mm": 5.1,
+            "interpretation": "Progressive disease, significant growth"
+          },
+          {
+            "date": "08/08/2023",
+            "diameter_mm": 28.6,
+            "delta_mm": 0.2,
+            "interpretation": "Stable disease, minimal change"
+          }
+        ]
+      },
+      {
+        "id": "F3",
+        "localisation": "lower lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "28/01/2023",
+            "diameter_mm": 14.3,
+            "delta_mm": null,
+            "interpretation": "Target lesion, baseline measurement"
+          },
+          {
+            "date": "22/05/2023",
+            "diameter_mm": 11.0,
+            "delta_mm": -3.3,
+            "interpretation": "Partial response, shrinkage"
+          },
+          {
+            "date": "18/07/2023",
+            "diameter_mm": 12.6,
+            "delta_mm": 1.6,
+            "interpretation": "Stable disease, slight increase"
+          },
+          {
+            "date": "08/08/2023",
+            "diameter_mm": 10.8,
+            "delta_mm": -1.8,
+            "interpretation": "Partial response, shrinkage"
+          }
+        ]
+      },
+      {
+        "id": "F4",
+        "localisation": "upper lobe left",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "28/01/2023",
+            "diameter_mm": 11.2,
+            "delta_mm": null,
+            "interpretation": "Non-target lesion, baseline noted"
+          }
+        ]
+      }
+    ],
+    "autres_observations": "Pathological-looking adenopathy in the anterior mediastinum noted on 28/01/2023. No pathological supraclavicular or axillary lymphadenopathy identified in subsequent studies."
+  },
+  "report:136F50A1:recist": "**REPORT**\n\n**Reason for Study:** ASSAY. STUDY TECHNIQUE: THORACIC CT with intravenous contrast, compared to previous CT available (08/08/2023).\n\n**Pulmonary Parenchyma Findings:**\nRegarding the previous CT scan, the following pulmonary parenchymal findings are observed:\n\n- Bilateral pulmonary nodular involvement compatible with M1, among which we monitored quantitatively:\n  - **(F1)** in the apical segment of the left upper lobe (LUL) measuring **19.4 mm** (previously 19.3 mm, image 12).\n  - **(F2)** in the apical segment of the left lower lobe (LLL) measuring **27.6 mm** (previously 28.6 mm, image 25).\n  - **(F3)** nodule measuring **11.8 mm** (previously 10.8 mm, image 23).\n\nNo new pulmonary nodules are identified. No pleural effusion is observed in the current study.\n\n**CONCLUSIONS:**\nStable pulmonary nodular disease (F1, F3) with slight decrease in size of F2 compared to the previous study. No new parenchymal abnormalities or pleural effusion.",
+  "judge:17A76C2A": {
+    "structure": "lungrad",
+    "reasoning": "The study focuses on lung nodule characterization and follow-up, which aligns with the LUNGRAD structure."
+  },
+  "evolution:17A76C2A:lungrad": {
+    "lesions": [
+      {
+        "id": "F4",
+        "localisation": "lower lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "03/05/2020",
+            "diameter_mm": 7.1,
+            "delta_mm": null,
+            "interpretation": "Solid nodule, indeterminate, correlate with prior studies"
+          }
+        ]
+      },
+      {
+        "id": "F2",
+        "localisation": "lower lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "03/05/2020",
+            "diameter_mm": 2.5,
+            "delta_mm": null,
+            "interpretation": "Subcentimeter nodule, likely benign, follow-up recommended"
+          }
+        ]
+      },
+      {
+        "id": "F3",
+        "localisation": "lower lobe right",
+        "relation_spatiale": "",
+        "measurements": [
+          {
+            "date": "03/05/2020",
+            "diameter_mm": 7.3,
+            "delta_mm": null,
+            "interpretation": "Solid nodule, indeterminate, consider short-term follow-up"
+          }
+        ]
+      }
+    ],
+    "autres_observations": "Slight paraseptal emphysema in the right apex."
+  },
+  "report:17A76C2A:lungrad": "**REPORT**\n\n**Pulmonary Parenchyma Findings:**\n\n- **(F2)** Previously identified 2.5 mm nodule in the right lung (slices 46-48 on 03/05/2020) now measures **7.1 mm** (slices 49-51), showing **significant growth**.\n- **(F3)** Previously identified 7.3 mm nodule in the right lung (slices 113-116 on 03/05/2020) now measures **12.4 mm** (slices 117-119), demonstrating **marked progression**.\n- **(F4)** Previously identified 6.5 mm nodule in the right lower lobe (RLL) (slices 123-126 on 03/05/2020) is **no longer detectable** in the current segmentation (slices 127-130).\n\n**Additional Findings:**\n- No new nodules identified.\n- No evidence of parenchymal consolidation or pleural effusion.\n\n**Conclusion:**\nSignificant growth of nodules **F2** and **F3**, warranting further evaluation. **F4** appears to have resolved or is no longer visible. Recommend short-interval follow-up or multidisciplinary discussion for further management."
+}
